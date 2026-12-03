@@ -267,4 +267,6 @@ See the [security policy](SECURITY.md) for reporting vulnerabilities.
 
 ## License
 
-This project is licensed under the MIT License. See the [license](LICENSE.md) for details.
+The Iterable MCP Server is open-source software provided under the MIT License. It is not part of the Services under your agreement with Iterable. Your use of Iterable's APIs through the MCP Server remains subject to that agreement.
+
+See the [license](LICENSE.md) for details.
