@@ -76,7 +76,7 @@
   },
   "dependencies": {
     "@alcyone-labs/zod-to-json-schema": "4.0.10",
-    "@iterable/api": "0.13.1",
+    "@iterable/api": "0.14.0",
     "@modelcontextprotocol/sdk": "1.32.2",
     "@primno/dpapi": "2.0.1",
     "@types/json-schema": "7.0.15",
